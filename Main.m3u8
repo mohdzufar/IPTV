@@ -14,15 +14,15 @@ https://raw.githubusercontent.com/mohdzufar/IPTV/refs/heads/main/Channels/RTM/TV
 #EXTINF:-1 tvg-chno="" tvg-name="Didik TV" tvg-id="DidikTVKPM.my" tvg-country="MY" tvg-logo="https://headend-api.tonton.com.my/v400/imageHelper.php?id=6420324:378:CHANNEL:IMAGE" group-title="Malaysia",Didik TV
 #EXTVLCOPT:http-referrer=https://watch.tonton.com.my/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://live-ssar-02.tonton.com.my/ntv7/master.m3u8?bpkio_serviceid=6c0958d82a830a0283e4c742ef6db379&did=968550488&dnt=0&ifatype=dpid&plt=web&ttd_uid2=A4AAAE8iwX7fgWxZ09ql5eIP68PZq1DuFCcPqzCKS2e9rETf1sRwXL5m5UqCMWxwrJ_oe8Qs4omXUu-gIvSlKKYsPHZmDeJjLaGN9uAuB3LyPlASa8qIS7CGCGFTiK67HmEOlSeOI6c-ymmy5w-agJmjrMgr9TTF424445dNyYEpHvoPnI042NqlAXWbInbGgowu1IDAwd6-f3-7ohkg65zEVA&account=2430811&ppid=3f8008e6cd41680e842e11ad49f1fbdb&rdid=968550488&is_lat=0&idtype=dpid&ssid=a68cc795-f35b-52ca-8cf9-40bf12a871ce&exp=1796110426&ac=MY%2CUNKNOWN&hmac=0xcca63593d37e441a5296cef63560831e89cf1dfa4fbce77af9c94000c27c5b84
+https://live-ssar-02.tonton.com.my/ntv7/master.m3u8?bpkio_serviceid=6c0958d82a830a0283e4c742ef6db379&did=968550488&dnt=0&ifatype=dpid&plt=web&ttd_uid2=A4AAAE8iwX7fgWxZ09ql5eIP68PZq1DuFCcPqzCKS2e9rETf1sRwXL5m5UqCMWxwrJ_oe8Qs4omXUu-gIvSlKKYsPHZmDeJjLaGN9uAuB3LyPlASa8qIS7CGCGFTiK67HmEOlSeOI6c-ymmy5w-agJmjrMgr9TTF424445dNyYEpHvoPnI042NqlAXWbInbGgowu1IDAwd6-f3-7ohkg65zEVA&account=2430811&ppid=3f8008e6cd41680e842e11ad49f1fbdb&rdid=968550488&is_lat=0&idtype=dpid&ssid=a68cc795-f35b-52ca-8cf9-40bf12a871ce&exp=1796132348&ac=MY%2CUNKNOWN&hmac=0x6fdf978d64b7d9467c059dabe1e09ae7c72b23ca9dba2db48076d7916efb8f01
 #EXTINF:-1 tvg-chno="" tvg-name="TV9" tvg-id="DidikTVKPM" tvg-country="MY" tvg-logo="https://headend-api.tonton.com.my/v400/imageHelper.php?id=6420326:378:CHANNEL:IMAGE" group-title="Malaysia",TV9
 #EXTVLCOPT:http-referrer=https://watch.tonton.com.my/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://live-ssar-02.tonton.com.my/tv9/master.m3u8?bpkio_serviceid=6c0958d82a830a026ba9f8eeb79ede62&did=968550488&dnt=0&ifatype=dpid&plt=web&ttd_uid2=A4AAAE8iwX7fgWxZ09ql5eIP68PZq1DuFCcPqzCKS2e9rETf1sRwXL5m5UqCMWxwrJ_oe8Qs4omXUu-gIvSlKKYsPHZmDeJjLaGN9uAuB3LyPlASa8qIS7CGCGFTiK67HmEOlSeOI6c-ymmy5w-agJmjrMgr9TTF424445dNyYEpHvoPnI042NqlAXWbInbGgowu1IDAwd6-f3-7ohkg65zEVA&account=2430811&ppid=3f8008e6cd41680e842e11ad49f1fbdb&rdid=968550488&is_lat=0&idtype=dpid&ssid=a68cc795-f35b-52ca-8cf9-40bf12a871ce&exp=1796110431&ac=MY%2CUNKNOWN&hmac=0x071ebebea2ce54caae363fb7e62a62347c74c3efeb49fb1f71ef39e3c36834de
+https://live-ssar-02.tonton.com.my/tv9/master.m3u8?bpkio_serviceid=6c0958d82a830a026ba9f8eeb79ede62&did=968550488&dnt=0&ifatype=dpid&plt=web&ttd_uid2=A4AAAE8iwX7fgWxZ09ql5eIP68PZq1DuFCcPqzCKS2e9rETf1sRwXL5m5UqCMWxwrJ_oe8Qs4omXUu-gIvSlKKYsPHZmDeJjLaGN9uAuB3LyPlASa8qIS7CGCGFTiK67HmEOlSeOI6c-ymmy5w-agJmjrMgr9TTF424445dNyYEpHvoPnI042NqlAXWbInbGgowu1IDAwd6-f3-7ohkg65zEVA&account=2430811&ppid=3f8008e6cd41680e842e11ad49f1fbdb&rdid=968550488&is_lat=0&idtype=dpid&ssid=a68cc795-f35b-52ca-8cf9-40bf12a871ce&exp=1796132353&ac=MY%2CUNKNOWN&hmac=0x15592ad5f7cd12adc596e25d393b1c331a896fe65a44b4c83adf389c61940372
 #EXTINF:-1 tvg-chno="9" tvg-name="Drama Sangat" tvg-id="DramaSangat.my" tvg-country="MY" tvg-logo="https://headend-api.tonton.com.my/v400/imageHelper.php?id=6420342:378:CHANNEL:IMAGE" group-title="Malaysia",Drama Sangat
 #EXTVLCOPT:http-referrer=https://watch.tonton.com.my/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://live-03.tonton.com.my/ds/master.m3u8?exp=1796110435&ac=MY%2CUNKNOWN&hmac=0x5e2080f5844ccdb797eb49f6f0e4e4711905556e3ce326268e05cc4ae7acdf00
+https://live-03.tonton.com.my/ds/master.m3u8?exp=1796132358&ac=MY%2CUNKNOWN&hmac=0xd7cbb9badc88f886d273df35501634452477246389eb5f3226f2a4883d83728e
 ## #EXTINF:-1 tvg-chno="6" tvg-name="TV6" tvg-id="370131" tvg-country="MY" tvg-logo="https://rtm-images.glueapi.io/320x0//live_channel/tv6_Trans.png" group-title="Malaysia",TV6
 ## #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
 ## #EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
@@ -68,7 +68,7 @@ https://raw.githubusercontent.com/mohdzufar/IPTV/refs/heads/main/Channels/ASTRO/
 #EXTINF:-1 tvg-chno="" tvg-name="Al-Hijrah" tvg-id="369680" tvg-country="MY" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/mytv/content/common/logos/channel/logos/esdfqp.png" group-title="Malaysia",Al-Hijrah
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://mana2.my/
-https://cuwf8jayq1.tenbytecdn.com/live/tvalhijrah/playlist.m3u8?md5=iXB9IBJCAE2FrIIon6GUXA&expires=1796102640
+https://cuwf8jayq1.tenbytecdn.com/live/tvalhijrah/playlist.m3u8?md5=VjrRJceohrvokaaNIPqGog&expires=1796124562
 ## #EXTINF:-1 tvg-chno="" tvg-name="EnjoyTV" tvg-id="" tvg-country="MY" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/mytv/content/common/channel/logos/hglfwv.png" group-title="Malaysia",EnjoyTV
 ## #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 ## #EXTVLCOPT:http-referrer=https://mana2.my/
@@ -76,11 +76,11 @@ https://cuwf8jayq1.tenbytecdn.com/live/tvalhijrah/playlist.m3u8?md5=iXB9IBJCAE2F
 #EXTINF:-1 tvg-chno="" tvg-name="BorneoTV" tvg-id="" tvg-country="MY" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/mytv/content/common/logos/channel/logos/npdqkp.png" group-title="Malaysia",BorneoTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://mana2.my/
-https://cuwf8jayq1.tenbytecdn.com/live/borneotv/playlist.m3u8?md5=Xik0_ebPfr5LZgOJnPYCyA&expires=1796102701
+https://cuwf8jayq1.tenbytecdn.com/live/borneotv/playlist.m3u8?md5=UR7riXNzPAc3gqXkP1Zevg&expires=1796124623
 #EXTINF:-1 tvg-chno="" tvg-name="SelangorTV" tvg-id="SelangorTV.my" tvg-country="MY" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/mytv/content/common/logos/channel/logos/emwijp.png" group-title="Malaysia",SelangorTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://mana2.my/
-https://cuwf8jayq1.tenbytecdn.com/live/selangortv/playlist.m3u8?md5=OYracnO_r84x56QuAQdTqw&expires=1796102788
+https://cuwf8jayq1.tenbytecdn.com/live/selangortv/playlist.m3u8?md5=AFXKdvy1J1f0ZQP-CUOL_A&expires=1796124684
 ## #EXTINF:-1 tvg-chno="" tvg-name="SukeTV" tvg-id="SukeTV.my" tvg-country="MY" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/mytv/content/common/logos/channel/logos/utgwdm.png" group-title="Malaysia",SukeTV
 ## #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 ## #EXTVLCOPT:http-referrer=https://mana2.my/
@@ -88,19 +88,19 @@ https://cuwf8jayq1.tenbytecdn.com/live/selangortv/playlist.m3u8?md5=OYracnO_r84x
 #EXTINF:-1 tvg-chno="" tvg-name="TVS" tvg-id="3942" tvg-country="MY" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/mytv/content/common/logos/channel/logos/filzbh.jpeg" group-title="Malaysia",TVS
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://mana2.my/
-https://cuwf8jayq1.tenbytecdn.com/abr-drm/tvs/playlist.m3u8?md5=L5BiRyxLuieRUECzPjyUlA&expires=1796102906
+https://cuwf8jayq1.tenbytecdn.com/abr-drm/tvs/playlist.m3u8?md5=1dik2kMR6P_ndqrrAqiFzg&expires=1796124806
 #EXTINF:-1 tvg-chno="" tvg-name="SukanPlus" tvg-id="" tvg-country="MY" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/mytv/content/common/logos/channel/logos/soxsng.jpeg" group-title="Malaysia",Sukan+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://mana2.my/
-https://0pnspbp7iq.tenbytecdn.com/live/sukanrtm/playlist.m3u8?md5=HxsytgDHZKYwRgsnvUbJ6A&expires=1796102819
+https://0pnspbp7iq.tenbytecdn.com/live/sukanrtm/playlist.m3u8?md5=8tVa-bn-ljrDCrGzboqq8w&expires=1796124713
 #EXTINF:-1 tvg-chno="" tvg-name="Bernama" tvg-id="1835" tvg-country="MY" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/mytv/content/common/logos/channel/logos/ivnvsj.png" group-title="Malaysia",Bernama
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://mana2.my/
-https://cuwf8jayq1.tenbytecdn.com/live/bernama/playlist.m3u8?md5=Kj53Jas-99xXnZHG-U3WFA&expires=1796102670
+https://cuwf8jayq1.tenbytecdn.com/live/bernama/playlist.m3u8?md5=1fSvSEe0Krzke7Q6qoApSQ&expires=1796124592
 #EXTINF:-1 tvg-chno="" tvg-name="Free Movies" tvg-id="" tvg-country="MY" tvg-logo="" group-title="Malaysia",Free Movies
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://mana2.my/
-https://cuwf8jayq1.tenbytecdn.com/live/freemovies/playlist.m3u8?md5=w_4GyAxPCRwuT4xMj4Vv6w&expires=1796102937
+https://cuwf8jayq1.tenbytecdn.com/live/freemovies/playlist.m3u8?md5=6LatLaksTcKkhzyy_93eXA&expires=1796124836
 ## #EXTINF:-1 tvg-chno="" tvg-name="Dewan Rakyat" tvg-id="DewanRakyat.my" tvg-country="MY" tvg-logo="https://rtm-images.glueapi.io/320x0/live_channel/7.png" group-title="Malaysia",Dewan Rakyat
 ## #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
 ## #EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
@@ -542,8 +542,8 @@ https://live-content.xumo.com/2715/content/XM04405O6X0WP0/28846020/master.m3u8
 https://raw.githubusercontent.com/mohdzufar/IPTV/refs/heads/main/Channels/China/mn静静nm.m3u8
 ## #EXTINF:-1 tvg-chno="" tvg-name="万事通熊猫" tvg-id="" tvg-country="CN" tvg-logo="" group-title="China",万事通熊猫
 ## https://raw.githubusercontent.com/mohdzufar/IPTV/refs/heads/main/Channels/China/万事通熊猫.m3u8
-#EXTINF:-1 tvg-chno="" tvg-name="douyu 19" tvg-id="" tvg-country="CN" tvg-logo="" group-title="China",douyu 19
-http://epg.112114.xyz/douyu/747764
+## #EXTINF:-1 tvg-chno="" tvg-name="douyu 19" tvg-id="" tvg-country="CN" tvg-logo="" group-title="China",douyu 19
+## https://raw.githubusercontent.com/mohdzufar/IPTV/refs/heads/main/Channels/China/douyu%2019.m3u8
 #EXTINF:-1 tvg-chno="" tvg-name="K-Content" tvg-id="CA1800004L7" tvg-country="KR" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB17000066A_20250826T004916SQUARE.png" group-title="Korea",K-Content
 https://jmp2.uk/stvp-GB17000066A
 ## #EXTINF:-1 tvg-chno="" tvg-name="K-Drama+" tvg-id="CA17000023Q" tvg-country="KR" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA17000023Q_20250826T234700SQUARE.png" group-title="Korea;Drama",K-Drama+
