@@ -26,6 +26,20 @@ MYT_OFFSET = "+0800"
 # Regex to capture YYYYMMDDHHMMSS and optional timezone offset
 XMLTV_TIME_RE = re.compile(r"^(\d{12}|\d{14})(?:\s*([+-]\d{4}|Z))?$")
 
+# --- XML sanitising -------------------------------------------------------
+# Characters that are illegal in XML 1.0
+ILLEGAL_XML_CHARS_RE = re.compile(
+    "[\x00-\x08\x0b\x0c\x0e-\x1f\ufffe\uffff]"
+)
+# Numeric character references pointing at illegal characters (&#0; &#x1F; ...)
+ILLEGAL_CHAR_REF_RE = re.compile(
+    r"&#(?:0*(?:[0-8]|1[12]|1[4-9]|2[0-9]|3[01])|[xX]0*(?:[0-8]|[bBcC]|[eEfF]|1[0-9a-fA-F]));"
+)
+# '&' that is not the start of a valid entity / character reference
+BARE_AMP_RE = re.compile(
+    r"&(?!(?:amp|lt|gt|quot|apos|#\d+|#[xX][0-9a-fA-F]+);)"
+)
+
 
 def log(message):
     print(message, flush=True)
@@ -49,6 +63,65 @@ def fetch_source_epg():
         data = gzip.decompress(data)
 
     return data.decode("utf-8-sig", errors="replace")
+
+
+def sanitize_xml_text(text):
+    """Clean common problems in third-party XMLTV so the strict parser accepts it."""
+    before = len(text)
+    text = ILLEGAL_XML_CHARS_RE.sub("", text)
+    text = ILLEGAL_CHAR_REF_RE.sub("", text)
+    text = BARE_AMP_RE.sub("&amp;", text)
+    log(f"Sanitised XML  : {before - len(text)} chars removed/changed (size delta)")
+    return text
+
+
+def show_error_context(text, error):
+    """Print the lines around the position of a ParseError."""
+    try:
+        line_no, col = error.position
+    except Exception:
+        return
+    lines = text.splitlines()
+    start = max(0, line_no - 3)
+    end = min(len(lines), line_no + 2)
+    log(f"--- XML error context (line {line_no}, column {col}) ---")
+    for i in range(start, end):
+        marker = ">>" if i + 1 == line_no else "  "
+        log(f"{marker} {i + 1}: {lines[i][:300]!r}")
+    log("--- end context ---")
+
+
+def parse_xml(xml_text):
+    """Parse strictly first; fall back to sanitising, then lxml recovery."""
+    # 1) Try as-is
+    try:
+        return ET.fromstring(xml_text.encode("utf-8"))
+    except ET.ParseError as err:
+        log(f"Strict parse failed: {err}")
+        show_error_context(xml_text, err)
+
+    # 2) Sanitise and retry
+    cleaned = sanitize_xml_text(xml_text)
+    try:
+        return ET.fromstring(cleaned.encode("utf-8"))
+    except ET.ParseError as err:
+        log(f"Parse after sanitising failed: {err}")
+        show_error_context(cleaned, err)
+
+    # 3) Last resort: lxml in recovery mode (if available)
+    try:
+        from lxml import etree as LET  # type: ignore
+    except ImportError:
+        log("lxml not installed – cannot use recovery mode.")
+        raise
+
+    log("Falling back to lxml recovery parser...")
+    parser = LET.XMLParser(recover=True, huge_tree=True, encoding="utf-8")
+    lroot = LET.fromstring(cleaned.encode("utf-8"), parser=parser)
+    if lroot is None:
+        raise RuntimeError("lxml recovery returned no root element")
+    # Convert back to a standard ElementTree element for the rest of the script
+    return ET.fromstring(LET.tostring(lroot, encoding="utf-8"))
 
 
 def localize_time(value):
@@ -93,7 +166,7 @@ def main():
     log("=" * 60)
 
     xml_text = fetch_source_epg()
-    root = ET.fromstring(xml_text.encode("utf-8"))
+    root = parse_xml(xml_text)
 
     # Set global <tv> date to current Malaysia time
     now_myt = datetime.now(timezone(timedelta(hours=8)))
@@ -101,6 +174,12 @@ def main():
 
     channel_count = len(root.findall("channel"))
     programme_count = len(root.findall("programme"))
+
+    # Safety check: don't overwrite a good EPG with an empty/broken one
+    if channel_count == 0 or programme_count == 0:
+        log("ERROR: parsed EPG has no channels/programmes – aborting, keeping old file.")
+        sys.exit(1)
+
     converted_count = convert_epg_times(root)
 
     OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
