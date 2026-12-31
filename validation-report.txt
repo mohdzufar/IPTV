@@ -1,14 +1,14 @@
 ==================================================================================================
  IPTV Playlist Validation Report
 ==================================================================================================
- Generated : 2026-12-31 10:30:57 MYT
+ Generated : 2026-12-31 22:24:03 MYT
  Source    : Channels/Flatten.m3u8
- Run time  : 7m 21s
+ Run time  : 10m 32s
 
  Total     : 230
- Active    : 120  (wrapper_kept=21  direct_url=99)
- Dead      : 110
- Success   : 52.2%
+ Active    : 119  (wrapper_kept=20  direct_url=99)
+ Dead      : 111
+ Success   : 51.7%
 
  Status  : OK = active   DEAD = failed
  Type    : hls_media = HLS segment playlist
@@ -103,8 +103,8 @@ No   Channel                       Group               Status  StreamType       
 111  TSN 1                         Sports              DEAD    all_urls_failed  dead          -   
 112  TSN 2                         Sports              DEAD    all_urls_failed  dead          -   
 113  TSN 3                         Sports              DEAD    all_urls_failed  dead          -   
-114  TSN 4                         Sports              DEAD    all_urls_failed  dead          -   
-115  TSN 5                         Sports              DEAD    all_urls_failed  dead          -   
+114  TSN 4                         Sports              DEAD    wrapper_api_0    dead          0   
+115  TSN 5                         Sports              DEAD    wrapper_api_0    dead          0   
 116  TNT Sports 1                  Sports              DEAD    wrapper_api_404  dead          404 
 117  TNT Sports 2                  Sports              DEAD    wrapper_api_404  dead          404 
 118  TNT Sports 3                  Sports              DEAD    wrapper_api_404  dead          404 
@@ -123,7 +123,7 @@ No   Channel                       Group               Status  StreamType       
 131  Xumo NBC Sport                Sports              OK      hls_master       direct_url    200 
 132  NBC Sport Now                 Sports              OK      hls_master       direct_url    200 
 133  Goal TV                       Sports              OK      hls_master       direct_url    200 
-134  Real Madrid TV                Sports              OK      hls_master       direct_url    200 
+134  Real Madrid TV                Sports              OK      hls_media        wrapper_kept  200 
 135  RedBull TV                    Sports              OK      hls_master       direct_url    200 
 136  Sport Fishing TV              Sports              OK      hls_master       direct_url    200 
 137  Wired2Fish                    Sports              OK      hls_master       direct_url    200 
@@ -142,13 +142,13 @@ No   Channel                       Group               Status  StreamType       
 150  Astro Football                Sports              DEAD    wrapper_api_404  dead          404 
 
 ==================================================================================================
- GROUP: News  (10 active  1 dead)
+ GROUP: News  (9 active  2 dead)
 ==================================================================================================
 No   Channel                       Group               Status  StreamType       MainEntry     HTTP
 ---  ----------------------------  ------------------  ------  ---------------  ------------  ----
 15   Berita RTM                    News                OK      hls_media        wrapper_kept  200 
 17   Astro Awani                   News                OK      hls_media        wrapper_kept  200 
-190  EuroNews                      News                OK      hls_media        wrapper_kept  200 
+190  EuroNews                      News                DEAD    all_urls_failed  dead          -   
 191  NBC News Now                  News                OK      hls_master       direct_url    200 
 192  CBS News 24/7                 News                OK      hls_master       direct_url    200 
 193  BBC News                      News                DEAD    all_urls_failed  dead          -   
@@ -254,7 +254,7 @@ No   Channel                       Group               Status  StreamType       
 ---  ----------------------------  ------------------  ------  ---------------  ------------  ----
 70   Cartoon Network               Kids                DEAD    all_urls_failed  dead          -   
 72   Disney Channel                Kids                DEAD    all_urls_failed  dead          -   
-73   Disney XD                     Kids                DEAD    all_urls_failed  dead          -   
+73   Disney XD                     Kids                DEAD    wrapper_api_0    dead          0   
 
 ==================================================================================================
  GROUP: Indonesia;Kids  (0 active  1 dead)
@@ -283,12 +283,12 @@ No   Channel                       Group               Status  StreamType       
 86   Sky Sport Golf                Golf                DEAD    all_urls_failed  dead          -   
 
 ==================================================================================================
- GROUP: Sports;Golf  (2 active  1 dead)
+ GROUP: Sports;Golf  (3 active  0 dead)
 ==================================================================================================
 No   Channel                       Group               Status  StreamType       MainEntry     HTTP
 ---  ----------------------------  ------------------  ------  ---------------  ------------  ----
 87   CCTV-Golf & Tennis            Sports;Golf         OK      hls_media        wrapper_kept  200 
-88   Astro Golf                    Sports;Golf         DEAD    all_urls_failed  dead          -   
+88   Astro Golf                    Sports;Golf         OK      mpeg_ts          direct_url    200 
 89   Journal du Golf TV            Sports;Golf         OK      hls_master       direct_url    200 
 
 ==================================================================================================
@@ -385,12 +385,12 @@ No   Channel                       Group               Status  StreamType       
 212  Love Pets                     Pets                DEAD    all_urls_failed  dead          -   
 
 ==================================================================================================
- GROUP: China  (3 active  0 dead)
+ GROUP: China  (2 active  1 dead)
 ==================================================================================================
 No   Channel                       Group               Status  StreamType       MainEntry     HTTP
 ---  ----------------------------  ------------------  ------  ---------------  ------------  ----
 217  mn静静nm                        China               OK      hls_media        wrapper_kept  200 
-218  万事通熊猫                         China               OK      hls_media        wrapper_kept  200 
+218  万事通熊猫                         China               DEAD    all_urls_failed  dead          -   
 219  douyu 19                      China               OK      hls_master       direct_url    200 
 
 ==================================================================================================
@@ -412,7 +412,7 @@ No   Channel                       Group               Status  StreamType       
 ==================================================================================================
 No   Channel                       Group               Status  StreamType       MainEntry     HTTP
 ---  ----------------------------  ------------------  ------  ---------------  ------------  ----
-221  K-Drama+                      Korea;Drama         DEAD    all_urls_failed  dead          -   
+221  K-Drama+                      Korea;Drama         DEAD    wrapper_api_0    dead          0   
 229  AsianCrush                    Korea;Drama         OK      hls_master       direct_url    200 
 
 ==================================================================================================
