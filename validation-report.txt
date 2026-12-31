@@ -1,14 +1,14 @@
 ==================================================================================================
  IPTV Playlist Validation Report
 ==================================================================================================
- Generated : 2026-12-31 22:24:03 MYT
+ Generated : 2027-01-01 04:58:38 MYT
  Source    : Channels/Flatten.m3u8
- Run time  : 10m 32s
+ Run time  : 7m 44s
 
  Total     : 230
- Active    : 119  (wrapper_kept=20  direct_url=99)
- Dead      : 111
- Success   : 51.7%
+ Active    : 116  (wrapper_kept=21  direct_url=95)
+ Dead      : 114
+ Success   : 50.4%
 
  Status  : OK = active   DEAD = failed
  Type    : hls_media = HLS segment playlist
@@ -25,7 +25,7 @@
            GitHub API to read the token refreshed earlier in this run.
 
 ==================================================================================================
- GROUP: Malaysia  (28 active  10 dead)
+ GROUP: Malaysia  (27 active  11 dead)
 ==================================================================================================
 No   Channel                       Group               Status  StreamType       MainEntry     HTTP
 ---  ----------------------------  ------------------  ------  ---------------  ------------  ----
@@ -43,7 +43,7 @@ No   Channel                       Group               Status  StreamType       
 20   Al-Hijrah                     Malaysia            OK      hls_master       direct_url    200 
 21   EnjoyTV                       Malaysia            DEAD    all_urls_failed  dead          -   
 22   BorneoTV                      Malaysia            OK      hls_master       direct_url    200 
-23   SelangorTV                    Malaysia            OK      hls_master       direct_url    200 
+23   SelangorTV                    Malaysia            DEAD    all_urls_failed  dead          -   
 24   SukeTV                        Malaysia            DEAD    all_urls_failed  dead          -   
 25   TVS                           Malaysia            OK      hls_master       direct_url    200 
 26   SukanPlus                     Malaysia            OK      hls_master       direct_url    200 
@@ -103,8 +103,8 @@ No   Channel                       Group               Status  StreamType       
 111  TSN 1                         Sports              DEAD    all_urls_failed  dead          -   
 112  TSN 2                         Sports              DEAD    all_urls_failed  dead          -   
 113  TSN 3                         Sports              DEAD    all_urls_failed  dead          -   
-114  TSN 4                         Sports              DEAD    wrapper_api_0    dead          0   
-115  TSN 5                         Sports              DEAD    wrapper_api_0    dead          0   
+114  TSN 4                         Sports              DEAD    all_urls_failed  dead          -   
+115  TSN 5                         Sports              DEAD    all_urls_failed  dead          -   
 116  TNT Sports 1                  Sports              DEAD    wrapper_api_404  dead          404 
 117  TNT Sports 2                  Sports              DEAD    wrapper_api_404  dead          404 
 118  TNT Sports 3                  Sports              DEAD    wrapper_api_404  dead          404 
@@ -142,13 +142,13 @@ No   Channel                       Group               Status  StreamType       
 150  Astro Football                Sports              DEAD    wrapper_api_404  dead          404 
 
 ==================================================================================================
- GROUP: News  (9 active  2 dead)
+ GROUP: News  (10 active  1 dead)
 ==================================================================================================
 No   Channel                       Group               Status  StreamType       MainEntry     HTTP
 ---  ----------------------------  ------------------  ------  ---------------  ------------  ----
 15   Berita RTM                    News                OK      hls_media        wrapper_kept  200 
 17   Astro Awani                   News                OK      hls_media        wrapper_kept  200 
-190  EuroNews                      News                DEAD    all_urls_failed  dead          -   
+190  EuroNews                      News                OK      hls_media        wrapper_kept  200 
 191  NBC News Now                  News                OK      hls_master       direct_url    200 
 192  CBS News 24/7                 News                OK      hls_master       direct_url    200 
 193  BBC News                      News                DEAD    all_urls_failed  dead          -   
@@ -254,7 +254,7 @@ No   Channel                       Group               Status  StreamType       
 ---  ----------------------------  ------------------  ------  ---------------  ------------  ----
 70   Cartoon Network               Kids                DEAD    all_urls_failed  dead          -   
 72   Disney Channel                Kids                DEAD    all_urls_failed  dead          -   
-73   Disney XD                     Kids                DEAD    wrapper_api_0    dead          0   
+73   Disney XD                     Kids                DEAD    all_urls_failed  dead          -   
 
 ==================================================================================================
  GROUP: Indonesia;Kids  (0 active  1 dead)
@@ -264,7 +264,7 @@ No   Channel                       Group               Status  StreamType       
 71   Nickelodeon Asia              Indonesia;Kids      DEAD    all_urls_failed  dead          -   
 
 ==================================================================================================
- GROUP: Golf  (10 active  3 dead)
+ GROUP: Golf  (8 active  5 dead)
 ==================================================================================================
 No   Channel                       Group               Status  StreamType       MainEntry     HTTP
 ---  ----------------------------  ------------------  ------  ---------------  ------------  ----
@@ -274,8 +274,8 @@ No   Channel                       Group               Status  StreamType       
 77   GolfNetwork                   Golf                OK      hls_master       direct_url    200 
 78   GolfNetwork Japan             Golf                OK      hls_master       direct_url    200 
 79   One Golf                      Golf                DEAD    all_urls_failed  dead          -   
-80   GolfPass                      Golf                OK      hls_master       direct_url    200 
-81   PGA Tour                      Golf                OK      hls_master       direct_url    200 
+80   GolfPass                      Golf                DEAD    wrapper_api_0    dead          0   
+81   PGA Tour                      Golf                DEAD    wrapper_api_0    dead          0   
 82   DP World Tour                 Golf                DEAD    all_urls_failed  dead          -   
 83   Golf Television               Golf                OK      hls_master       direct_url    200 
 84   SBS_Golf                      Golf                OK      hls_master       direct_url    200 
@@ -283,12 +283,12 @@ No   Channel                       Group               Status  StreamType       
 86   Sky Sport Golf                Golf                DEAD    all_urls_failed  dead          -   
 
 ==================================================================================================
- GROUP: Sports;Golf  (3 active  0 dead)
+ GROUP: Sports;Golf  (2 active  1 dead)
 ==================================================================================================
 No   Channel                       Group               Status  StreamType       MainEntry     HTTP
 ---  ----------------------------  ------------------  ------  ---------------  ------------  ----
 87   CCTV-Golf & Tennis            Sports;Golf         OK      hls_media        wrapper_kept  200 
-88   Astro Golf                    Sports;Golf         OK      mpeg_ts          direct_url    200 
+88   Astro Golf                    Sports;Golf         DEAD    all_urls_failed  dead          -   
 89   Journal du Golf TV            Sports;Golf         OK      hls_master       direct_url    200 
 
 ==================================================================================================
@@ -333,8 +333,8 @@ No   Channel                       Group               Status  StreamType       
 173  Wedotv Movies                 Movies              DEAD    all_urls_failed  dead          -   
 174  Miramax                       Movies              OK      hls_media        wrapper_kept  200 
 175  Universal Movie               Movies              OK      hls_master       direct_url    200 
-176  Cinemax                       Movies              DEAD    all_urls_failed  dead          -   
-177  Hallmark Channel              Movies              DEAD    all_urls_failed  dead          -   
+176  Cinemax                       Movies              DEAD    wrapper_api_0    dead          0   
+177  Hallmark Channel              Movies              DEAD    wrapper_api_0    dead          0   
 178  HBO                           Movies              DEAD    all_urls_failed  dead          -   
 179  HBO 2                         Movies              DEAD    all_urls_failed  dead          -   
 180  HBO Movies                    Movies              DEAD    wrapper_api_404  dead          404 
@@ -412,7 +412,7 @@ No   Channel                       Group               Status  StreamType       
 ==================================================================================================
 No   Channel                       Group               Status  StreamType       MainEntry     HTTP
 ---  ----------------------------  ------------------  ------  ---------------  ------------  ----
-221  K-Drama+                      Korea;Drama         DEAD    wrapper_api_0    dead          0   
+221  K-Drama+                      Korea;Drama         DEAD    all_urls_failed  dead          -   
 229  AsianCrush                    Korea;Drama         OK      hls_master       direct_url    200 
 
 ==================================================================================================
