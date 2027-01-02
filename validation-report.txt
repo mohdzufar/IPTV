@@ -1,9 +1,9 @@
 ==================================================================================================
  IPTV Playlist Validation Report
 ==================================================================================================
- Generated : 2027-01-02 10:42:32 MYT
+ Generated : 2027-01-02 22:06:36 MYT
  Source    : Channels/Flatten.m3u8
- Run time  : 7m 15s
+ Run time  : 5m 41s
 
  Total     : 230
  Active    : 120  (wrapper_kept=21  direct_url=99)
